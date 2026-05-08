@@ -1,0 +1,8 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+pydantic-settings==2.8.1
+anthropic[bedrock]==0.52.0
+aiosqlite==0.21.0
+PyJWT==2.10.1
+sympy==1.13.3
+python-dotenv==1.1.0
